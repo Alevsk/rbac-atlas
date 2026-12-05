@@ -1,0 +1,86 @@
+{
+  "metadata": {
+    "version": "13.0.0-rc7",
+    "name": "gitea",
+    "source": "charts/gitea__gitea__13.0.0-rc7/",
+    "timestamp": 1796452253,
+    "extra": {
+      "helm": {
+        "description": "Gitea Helm chart for Kubernetes",
+        "home": "",
+        "icon": "https://gitea.com/assets/img/logo.svg",
+        "keywords": [
+          "git",
+          "issue tracker",
+          "code review",
+          "wiki",
+          "gitea",
+          "gogs"
+        ],
+        "kubeVersion": "",
+        "maintainers": [
+          {
+            "name": "Markus Pesch",
+            "email": "markus.pesch+apps@cryptic.systems"
+          },
+          {
+            "name": "Daan Selen",
+            "email": "dselen@nerthus.nl"
+          },
+          {
+            "name": "Christopher Homberger",
+            "email": "christopher.homberger@web.de"
+          }
+        ],
+        "sources": [
+          "https://gitea.com/gitea/helm-gitea",
+          "https://github.com/go-gitea/gitea",
+          "https://docker.gitea.com/gitea"
+        ]
+      }
+    }
+  },
+  "serviceAccountData": [
+    {
+      "serviceAccountName": "gitea",
+      "namespace": "default",
+      "automountToken": false,
+      "secrets": null,
+      "imagePullSecrets": null
+    },
+    {
+      "serviceAccountName": "gitea-valkey",
+      "namespace": "default",
+      "automountToken": false,
+      "secrets": null,
+      "imagePullSecrets": null
+    }
+  ],
+  "serviceAccountPermissions": [],
+  "serviceAccountWorkloads": [
+    {
+      "serviceAccountName": "gitea",
+      "namespace": "default",
+      "workloadType": "Deployment",
+      "workloadName": "gitea",
+      "containerName": "gitea",
+      "image": "docker.gitea.com/gitea:28.0.0-rootless"
+    },
+    {
+      "serviceAccountName": "",
+      "namespace": "default",
+      "workloadType": "Pod",
+      "workloadName": "gitea-valkey-test-auth-generated",
+      "containerName": "test-auth",
+      "image": "docker.io/valkey/valkey:9.1.3"
+    },
+    {
+      "serviceAccountName": "gitea-valkey",
+      "namespace": "default",
+      "workloadType": "Deployment",
+      "workloadName": "gitea-valkey",
+      "containerName": "gitea-valkey",
+      "image": "docker.io/valkey/valkey:9.1.3"
+    }
+  ]
+}
