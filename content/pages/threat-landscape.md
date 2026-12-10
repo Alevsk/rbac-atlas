@@ -1,19 +1,19 @@
 ---
 title: "Cloud-Native Threat Landscape"
 description: "RBAC risk analysis across 259 Kubernetes open-source projects"
-date: "2026-12-09"
+date: "2026-12-10"
 ---
 
-This report is auto-generated from the latest RBAC Atlas scan (**2026-12-09**). It analyzes the RBAC permissions of **259** Kubernetes open-source projects across **28390** manifest versions to provide a snapshot of the current cloud-native threat landscape.
+This report is auto-generated from the latest RBAC Atlas scan (**2026-12-10**). It analyzes the RBAC permissions of **259** Kubernetes open-source projects across **28402** manifest versions to provide a snapshot of the current cloud-native threat landscape.
 
 ## At a Glance
 
 | Metric | Value |
 |--------|-------|
 | Projects analyzed | 259 |
-| Total manifest versions | 28390 |
+| Total manifest versions | 28402 |
 | Avg service accounts per project | 2.13 |
-| Avg permission bindings per project | 31.85 |
+| Avg permission bindings per project | 31.86 |
 | Avg workloads per project | 3.5 |
 | Avg critical risks per project | 3.47 |
 | Avg high risks per project | 4.03 |
@@ -29,8 +29,8 @@ This report is auto-generated from the latest RBAC Atlas scan (**2026-12-09**). 
 | {{< risk "Critical" >}} | 899 | 10.9% |
 | {{< risk "High" >}} | 1044 | 12.65% |
 | {{< risk "Medium" >}} | 534 | 6.47% |
-| {{< risk "Low" >}} | 5773 | 69.98% |
-| **Total** | **8250** | |
+| {{< risk "Low" >}} | 5774 | 69.98% |
+| **Total** | **8251** | |
 
 ## Top 10 RBAC Risk Tags
 
@@ -51,7 +51,7 @@ This report is auto-generated from the latest RBAC Atlas scan (**2026-12-09**). 
 
 | Rule | Occurrences |
 |------|-------------|
-| Base Risk Level - Low | 7215 |
+| Base Risk Level - Low | 7216 |
 | Base Risk Level - High | 915 |
 | Read ConfigMaps in a namespace | 258 |
 | Read secrets in a namespace | 246 |
