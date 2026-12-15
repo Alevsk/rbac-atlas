@@ -1,13 +1,13 @@
 ---
 title: "kwatch"
-description: "See what broke. Understand why. Know what to do next. kwatch watches your Kubernetes cluster, finds the one thing that caused a failure and tells your team in plain words, with the command to fix it."
+description: "kwatch finds the root cause of a Kubernetes failure and sends your team one incident with the evidence and the command to fix it, instead of fifty alerts. See what broke, understand why, know what to do next."
 ---
+
 ## kwatch
 
-See what broke. Understand why. Know what to do next. kwatch watches your Kubernetes cluster, finds the one thing that caused a failure and tells your team in plain words, with the command to fix it.
+kwatch finds the root cause of a Kubernetes failure and sends your team one incident with the evidence and the command to fix it, instead of fifty alerts. See what broke, understand why, know what to do next.
 
 ## Sources
 
 - https://kwatch.dev
 - https://github.com/abahmed/kwatch
-
