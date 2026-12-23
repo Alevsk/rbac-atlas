@@ -1,0 +1,153 @@
+{
+  "metadata": {
+    "version": "0.54.0",
+    "name": "sbom-operator",
+    "source": "charts/ckotzbauer__sbom-operator__0.54.0/",
+    "timestamp": 1798002392,
+    "extra": {
+      "helm": {
+        "description": "Catalogue all images of a Kubernetes cluster to multiple targets with Syft",
+        "home": "https://github.com/ckotzbauer/sbom-operator",
+        "icon": "",
+        "keywords": [
+          "kubernetes-operator",
+          "operator",
+          "sbom",
+          "syft",
+          "git",
+          "supply-chain-security"
+        ],
+        "kubeVersion": "",
+        "maintainers": [
+          {
+            "name": "ckotzbauer",
+            "email": "git@ckotzbauer.de"
+          }
+        ],
+        "sources": [
+          "https://github.com/ckotzbauer/sbom-operator",
+          "https://github.com/ckotzbauer/helm-charts"
+        ]
+      }
+    }
+  },
+  "serviceAccountData": [
+    {
+      "serviceAccountName": "sbom-operator",
+      "namespace": "default",
+      "automountToken": false,
+      "secrets": null,
+      "imagePullSecrets": null
+    }
+  ],
+  "serviceAccountPermissions": [
+    {
+      "serviceAccountName": "sbom-operator",
+      "namespace": "default",
+      "roleType": "ClusterRole",
+      "roleName": "sbom-operator",
+      "apiGroup": "apps",
+      "resource": "replicasets",
+      "resourceName": "",
+      "verbs": [
+        "get",
+        "list"
+      ],
+      "riskLevel": "Low",
+      "tags": [],
+      "matchedRiskRules": [
+        {
+          "id": 9996,
+          "name": "Base Risk Level - Low",
+          "link": "https://rbac-atlas.github.io/rules/9996/"
+        }
+      ]
+    },
+    {
+      "serviceAccountName": "sbom-operator",
+      "namespace": "default",
+      "roleType": "ClusterRole",
+      "roleName": "sbom-operator",
+      "apiGroup": "",
+      "resource": "pods",
+      "resourceName": "",
+      "verbs": [
+        "get",
+        "list",
+        "update",
+        "watch"
+      ],
+      "riskLevel": "Low",
+      "tags": [],
+      "matchedRiskRules": [
+        {
+          "id": 9996,
+          "name": "Base Risk Level - Low",
+          "link": "https://rbac-atlas.github.io/rules/9996/"
+        }
+      ]
+    },
+    {
+      "serviceAccountName": "sbom-operator",
+      "namespace": "default",
+      "roleType": "ClusterRole",
+      "roleName": "sbom-operator",
+      "apiGroup": "",
+      "resource": "namespaces",
+      "resourceName": "",
+      "verbs": [
+        "list",
+        "watch"
+      ],
+      "riskLevel": "Low",
+      "tags": [
+        "InformationDisclosure",
+        "Reconnaissance",
+        "ClusterStructure"
+      ],
+      "matchedRiskRules": [
+        {
+          "id": 1082,
+          "name": "List Namespaces (Cluster Reconnaissance)",
+          "link": "https://rbac-atlas.github.io/rules/1082/"
+        },
+        {
+          "id": 9996,
+          "name": "Base Risk Level - Low",
+          "link": "https://rbac-atlas.github.io/rules/9996/"
+        }
+      ]
+    },
+    {
+      "serviceAccountName": "sbom-operator",
+      "namespace": "default",
+      "roleType": "ClusterRole",
+      "roleName": "sbom-operator",
+      "apiGroup": "",
+      "resource": "secrets",
+      "resourceName": "",
+      "verbs": [
+        "get"
+      ],
+      "riskLevel": "Low",
+      "tags": [],
+      "matchedRiskRules": [
+        {
+          "id": 9996,
+          "name": "Base Risk Level - Low",
+          "link": "https://rbac-atlas.github.io/rules/9996/"
+        }
+      ]
+    }
+  ],
+  "serviceAccountWorkloads": [
+    {
+      "serviceAccountName": "sbom-operator",
+      "namespace": "default",
+      "workloadType": "Deployment",
+      "workloadName": "sbom-operator",
+      "containerName": "sbom-operator",
+      "image": "ghcr.io/ckotzbauer/sbom-operator:0.53.0@sha256:615cad58a9ec12e09d58126f828925b7e1ab2e3b0c00628d803acf34105acf6d"
+    }
+  ]
+}

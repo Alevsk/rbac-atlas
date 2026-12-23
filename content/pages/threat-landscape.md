@@ -1,17 +1,17 @@
 ---
 title: "Cloud-Native Threat Landscape"
 description: "RBAC risk analysis across 259 Kubernetes open-source projects"
-date: "2026-12-22"
+date: "2026-12-23"
 ---
 
-This report is auto-generated from the latest RBAC Atlas scan (**2026-12-22**). It analyzes the RBAC permissions of **259** Kubernetes open-source projects across **28549** manifest versions to provide a snapshot of the current cloud-native threat landscape.
+This report is auto-generated from the latest RBAC Atlas scan (**2026-12-23**). It analyzes the RBAC permissions of **259** Kubernetes open-source projects across **28560** manifest versions to provide a snapshot of the current cloud-native threat landscape.
 
 ## At a Glance
 
 | Metric | Value |
 |--------|-------|
 | Projects analyzed | 259 |
-| Total manifest versions | 28549 |
+| Total manifest versions | 28560 |
 | Avg service accounts per project | 2.13 |
 | Avg permission bindings per project | 31.85 |
 | Avg workloads per project | 3.5 |
