@@ -1,23 +1,23 @@
 ---
 title: "Cloud-Native Threat Landscape"
 description: "RBAC risk analysis across 259 Kubernetes open-source projects"
-date: "2026-12-26"
+date: "2026-12-27"
 ---
 
-This report is auto-generated from the latest RBAC Atlas scan (**2026-12-26**). It analyzes the RBAC permissions of **259** Kubernetes open-source projects across **28579** manifest versions to provide a snapshot of the current cloud-native threat landscape.
+This report is auto-generated from the latest RBAC Atlas scan (**2026-12-27**). It analyzes the RBAC permissions of **259** Kubernetes open-source projects across **28585** manifest versions to provide a snapshot of the current cloud-native threat landscape.
 
 ## At a Glance
 
 | Metric | Value |
 |--------|-------|
 | Projects analyzed | 259 |
-| Total manifest versions | 28579 |
+| Total manifest versions | 28585 |
 | Avg service accounts per project | 2.13 |
-| Avg permission bindings per project | 31.85 |
+| Avg permission bindings per project | 31.84 |
 | Avg workloads per project | 3.5 |
 | Avg critical risks per project | 3.46 |
 | Avg high risks per project | 4.03 |
-| Avg medium risks per project | 2.06 |
+| Avg medium risks per project | 2.05 |
 | Avg low risks per project | 22.29 |
 | Projects with critical risks | 173 |
 | Projects with no RBAC permissions | 53 |
@@ -26,18 +26,18 @@ This report is auto-generated from the latest RBAC Atlas scan (**2026-12-26**). 
 
 | Risk Level | Count | Percentage |
 |------------|-------|------------|
-| {{< risk "Critical" >}} | 897 | 10.87% |
+| {{< risk "Critical" >}} | 897 | 10.88% |
 | {{< risk "High" >}} | 1044 | 12.66% |
-| {{< risk "Medium" >}} | 534 | 6.47% |
-| {{< risk "Low" >}} | 5774 | 70.0% |
-| **Total** | **8249** | |
+| {{< risk "Medium" >}} | 532 | 6.45% |
+| {{< risk "Low" >}} | 5774 | 70.01% |
+| **Total** | **8247** | |
 
 ## Top 10 RBAC Risk Tags
 
 | Risk Tag | Occurrences |
 |----------|-------------|
 | {{< tag "InformationDisclosure" >}} | 1139 |
-| {{< tag "WildcardPermission" >}} | 1035 |
+| {{< tag "WildcardPermission" >}} | 1033 |
 | {{< tag "ClusterWideAccess" >}} | 917 |
 | {{< tag "Tampering" >}} | 839 |
 | {{< tag "PotentialPrivilegeEscalation" >}} | 576 |
@@ -60,7 +60,7 @@ This report is auto-generated from the latest RBAC Atlas scan (**2026-12-26**). 
 | Modify ConfigMaps in a namespace | 148 |
 | List Namespaces (Cluster Reconnaissance) | 143 |
 | Read RBAC configuration cluster-wide | 139 |
-| Base Risk Level - Medium | 118 |
+| Base Risk Level - Medium | 116 |
 
 ## Top 10 Riskiest Projects
 
