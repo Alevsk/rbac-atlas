@@ -1,24 +1,24 @@
 ---
 title: "Cloud-Native Threat Landscape"
 description: "RBAC risk analysis across 259 Kubernetes open-source projects"
-date: "2026-12-28"
+date: "2026-12-29"
 ---
 
-This report is auto-generated from the latest RBAC Atlas scan (**2026-12-28**). It analyzes the RBAC permissions of **259** Kubernetes open-source projects across **28588** manifest versions to provide a snapshot of the current cloud-native threat landscape.
+This report is auto-generated from the latest RBAC Atlas scan (**2026-12-29**). It analyzes the RBAC permissions of **259** Kubernetes open-source projects across **28595** manifest versions to provide a snapshot of the current cloud-native threat landscape.
 
 ## At a Glance
 
 | Metric | Value |
 |--------|-------|
 | Projects analyzed | 259 |
-| Total manifest versions | 28588 |
+| Total manifest versions | 28595 |
 | Avg service accounts per project | 2.13 |
-| Avg permission bindings per project | 31.84 |
+| Avg permission bindings per project | 32.12 |
 | Avg workloads per project | 3.5 |
 | Avg critical risks per project | 3.46 |
 | Avg high risks per project | 4.03 |
 | Avg medium risks per project | 2.05 |
-| Avg low risks per project | 22.29 |
+| Avg low risks per project | 22.58 |
 | Projects with critical risks | 173 |
 | Projects with no RBAC permissions | 53 |
 
@@ -26,11 +26,11 @@ This report is auto-generated from the latest RBAC Atlas scan (**2026-12-28**). 
 
 | Risk Level | Count | Percentage |
 |------------|-------|------------|
-| {{< risk "Critical" >}} | 897 | 10.88% |
-| {{< risk "High" >}} | 1044 | 12.66% |
-| {{< risk "Medium" >}} | 532 | 6.45% |
-| {{< risk "Low" >}} | 5774 | 70.01% |
-| **Total** | **8247** | |
+| {{< risk "Critical" >}} | 897 | 10.78% |
+| {{< risk "High" >}} | 1044 | 12.55% |
+| {{< risk "Medium" >}} | 532 | 6.39% |
+| {{< risk "Low" >}} | 5847 | 70.28% |
+| **Total** | **8320** | |
 
 ## Top 10 RBAC Risk Tags
 
@@ -44,14 +44,14 @@ This report is auto-generated from the latest RBAC Atlas scan (**2026-12-28**). 
 | {{< tag "DataExposure" >}} | 542 |
 | {{< tag "Reconnaissance" >}} | 535 |
 | {{< tag "PrivilegeEscalation" >}} | 455 |
-| {{< tag "ResourceNameRestricted" >}} | 452 |
+| {{< tag "ResourceNameRestricted" >}} | 453 |
 | {{< tag "DenialOfService" >}} | 323 |
 
 ## Top 10 Triggered Risk Rules
 
 | Rule | Occurrences |
 |------|-------------|
-| Base Risk Level - Low | 7214 |
+| Base Risk Level - Low | 7287 |
 | Base Risk Level - High | 915 |
 | Read ConfigMaps in a namespace | 258 |
 | Read secrets in a namespace | 245 |
